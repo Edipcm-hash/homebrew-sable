@@ -15,7 +15,7 @@ sable --version   # sable 2.1.0 (Beta / Experimental)
 | macOS 14+ arm64 (Apple Silicon) | `sable-v2.1.0-macos-native.zip` | published, built on macOS 15 |
 | Linux x86_64 (glibc) | `sable-v2.1.0-linux-x86_64-gnu.zip` | published, built on Ubuntu |
 | Linux arm64 (glibc) | `sable-v2.1.0-linux-aarch64-gnu.zip` | published, cross-built + QEMU-tested |
-| macOS Intel | — | not yet published |
+| macOS Intel (x86_64) | `sable-v2.1.0-macos-x86_64.zip` | published, cross-built + Rosetta-tested |
 | Windows | — | use `install.ps1` from the main repo |
 
 The formula pins the SHA-256 of the published ZIPs. Homebrew downloads the release

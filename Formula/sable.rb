@@ -1,7 +1,6 @@
 class Sable < Formula
   desc "Post-quantum hybrid file encryption with built-in sender signatures"
   homepage "https://github.com/Edipcm-hash/sable"
-  version "2.1.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
@@ -26,3 +25,4 @@ class Sable < Formula
     assert_match "2.1.0", shell_output("#{bin}/sable --version")
   end
 end
+

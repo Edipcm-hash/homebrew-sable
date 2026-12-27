@@ -25,4 +25,3 @@ class Sable < Formula
     assert_match "2.1.0", shell_output("#{bin}/sable --version")
   end
 end
-

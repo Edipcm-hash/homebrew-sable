@@ -16,6 +16,7 @@ jobs:
       - name: Tap and audit
         run: |
           brew tap Edipcm-hash/sable
+          brew trust Edipcm-hash/sable
           brew audit --strict --online Edipcm-hash/sable/sable
       - name: Install from tap and smoke test
         run: |
@@ -23,3 +24,4 @@ jobs:
           sable --version
           test "$(sable --version)" = "sable 2.1.0 (Beta / Experimental)"
           sable doctor --json | python3 -c "import json,sys; d=json.load(sys.stdin); assert d['version']=='2.1.0'; assert d['status']=='Beta / Experimental'; print('brew install OK', d['version'], d['status'])"
+

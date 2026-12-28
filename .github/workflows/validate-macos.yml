@@ -20,7 +20,7 @@ jobs:
           brew trust Edipcm-hash/sable
           brew install Edipcm-hash/sable/sable
           sable --version
-          test "$(sable --version)" = "sable 2.5.0 (Beta / Experimental)"
-          sable doctor --json | python3 -c "import json,sys; d=json.load(sys.stdin); assert d['version']=='2.5.0'; assert d['status']=='Beta / Experimental'; print('macOS brew install OK', d['version'], d['status'])"
+          test "$(sable --version)" = "sable 2.6.0 (Beta / Experimental)"
+          sable doctor --json | python3 -c "import json,sys; d=json.load(sys.stdin); assert d['version']=='2.6.0'; assert d['status']=='Beta / Experimental'; print('macOS brew install OK', d['version'], d['status'])"
 
 

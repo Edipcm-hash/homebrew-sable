@@ -5,17 +5,17 @@ Homebrew tap for **Sable** — Beta / Experimental file encryption.
 ```sh
 brew tap Edipcm-hash/sable
 brew install sable
-sable --version   # sable 2.5.0 (Beta / Experimental)
+sable --version   # sable 2.6.0 (Beta / Experimental)
 ```
 
 ## Supported platforms
 
 | Platform | Asset | Status |
 |---|---|---|
-| macOS 14+ arm64 (Apple Silicon) | `sable-v2.5.0-macos-native.zip` | published, built on macOS 15 |
-| Linux x86_64 (glibc) | `sable-v2.5.0-linux-x86_64-gnu.zip` | published, built on Ubuntu |
-| Linux arm64 (glibc) | `sable-v2.5.0-linux-aarch64-gnu.zip` | published, cross-built + QEMU-tested |
-| macOS Intel (x86_64) | `sable-v2.5.0-macos-x86_64.zip` | published, x86_64 runner build + Rosetta-tested |
+| macOS 14+ arm64 (Apple Silicon) | `sable-v2.6.0-macos-native.zip` | published, built on macOS 15 |
+| Linux x86_64 (glibc) | `sable-v2.6.0-linux-x86_64-gnu.zip` | published, built on Ubuntu |
+| Linux arm64 (glibc) | `sable-v2.6.0-linux-aarch64-gnu.zip` | published, cross-built + QEMU-tested |
+| macOS Intel (x86_64) | `sable-v2.6.0-macos-x86_64.zip` | published, x86_64 runner build + Rosetta-tested |
 | Windows | — | use `install.ps1` from the main repo |
 
 The formula pins the SHA-256 of the published ZIPs. Homebrew downloads the release
@@ -23,7 +23,7 @@ asset and installs the `sable` binary from its root. The binaries are **not code
 
 ## Security status
 
-Sable v2.5.0 is **Beta / Experimental**: no independent security audit, no external
+Sable v2.6.0 is **Beta / Experimental**: no independent security audit, no external
 testing, no production-use claim. Hybrid X25519 + ML-KEM-768 recipients are Sable
 identities; `-R` SSH Ed25519 recipients are **classical-only (X25519, no ML-KEM)**.
 See the [main repository](https://github.com/Edipcm-hash/sable) and

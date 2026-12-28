@@ -22,8 +22,8 @@ jobs:
         run: |
           brew install Edipcm-hash/sable/sable
           sable --version
-          test "$(sable --version)" = "sable 2.4.0 (Beta / Experimental)"
-          sable doctor --json | python3 -c "import json,sys; d=json.load(sys.stdin); assert d['version']=='2.4.0'; assert d['status']=='Beta / Experimental'; print('brew install OK', d['version'], d['status'])"
+          test "$(sable --version)" = "sable 2.5.0 (Beta / Experimental)"
+          sable doctor --json | python3 -c "import json,sys; d=json.load(sys.stdin); assert d['version']=='2.5.0'; assert d['status']=='Beta / Experimental'; print('brew install OK', d['version'], d['status'])"
 
 
 
